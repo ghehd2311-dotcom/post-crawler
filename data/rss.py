@@ -5,4 +5,5 @@ def getUrls():
         "https://codefrontend.com/rss/",
         "https://blog.logrocket.com/feed/",
         "https://react.dev/rss.xml",
+        "https://www.heropy.dev/rss.xml",
     ]

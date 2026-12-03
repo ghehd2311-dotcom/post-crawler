@@ -6,8 +6,8 @@ from utils.week_time import get_week_folder, get_year_folder, get_Date_folder
 
 year = str(get_year_folder())
 week = str(get_week_folder(datetime.now().strftime("%Y-%m-%d")))
-base_path = r"C:\Users\백호동\Documents\Obsidian Vault\TechBlog"
-
+# base_path = r"C:\Users\백호동\Documents\Obsidian Vault\TechBlog"
+base_path = r"C:\Users\백호동\OneDrive\문서\Obsidian Vault\TechBlog"
 path = os.path.join(base_path, year, week)
 
 vault = Path(path)
