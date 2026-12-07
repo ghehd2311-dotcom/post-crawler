@@ -12,7 +12,7 @@ def get_week_folder(date_str):
 
     month = date.month
 
-    week = ((date.day - 1) // 7) + 1
+    week = (date.day // 7) + 1
 
     return f"{month}월 {week}주차"
 
